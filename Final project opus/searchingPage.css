@@ -1,0 +1,99 @@
+@import url("https://fonts.googleapis.com/css2?family=Libertinus+Mono&family=Manufacturing+Consent&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Mozilla+Headline:wght@200..700&family=Mulish:ital,wght@0,200..1000;1,200..1000&family=Nata+Sans:wght@100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Winky+Rough:ital,wght@0,300..900;1,300..900&display=swap");
+* {
+  font-family: "Nata Sans", sans-serif;
+}
+
+body {
+  margin: 0;
+  text-align: center;
+  transition: background-color 0.4s, color 0.4s;
+}
+
+header {
+  display: flex;
+  justify-content: flex-end;
+  padding: 10px 20px;
+}
+
+nav a,
+nav button {
+  margin-left: 15px;
+  color: inherit;
+  border: none;
+  background: none;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+main {
+  margin-top: 150px;
+  height: 300px;
+}
+main h1 {
+  font-size: 90px;
+  font-weight: normal;
+}
+input {
+  padding: 8px;
+  width: 50%;
+  height: 30px;
+  border: 1px solid #3e3e41;
+  border-radius: 20px;
+}
+.next {
+  width: 50px;
+  height: 45px;
+  border: 1px solid #3e3e41;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.light-mode {
+  background-color: rgb(227, 244, 249);
+  color: rgb(137, 83, 64);
+}
+
+.dark-mode {
+  background-color: rgb(0, 0, 0);
+  color: rgb(28, 31, 241);
+}
+
+.dark-mode input {
+  background-color: #2e2b2b;
+  color: white;
+  border: 1px solid #ffffff;
+}
+
+.back {
+  width: 150px;
+  display: block;
+  text-align: center;
+  background: rgb(28, 31, 241);
+  color: white;
+  border-radius: 40px;
+  cursor: pointer;
+  margin-top: 100px;
+  margin-left: 45%;
+  padding: 5px;
+}
+
+@media (max-width: 599px) {
+  .back {
+    width: 100px;
+  }
+  main h1 {
+    font-size: 50px;
+  }
+  input {
+    width: 400px;
+  }
+}
+
+@media (min-width: 600px) and (max-width: 1000px) {
+  .back {
+    margin-left: 250px;
+  }
+  input {
+    width: 500px;
+  }
+}

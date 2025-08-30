@@ -1,0 +1,70 @@
+@import url("https://fonts.googleapis.com/css2?family=Libertinus+Mono&family=Manufacturing+Consent&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Mozilla+Headline:wght@200..700&family=Mulish:ital,wght@0,200..1000;1,200..1000&family=Nata+Sans:wght@100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Winky+Rough:ital,wght@0,300..900;1,300..900&display=swap");
+* {
+  font-family: "Nata Sans", sans-serif;
+}
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(to right, #71b7e6, #daeff5);
+}
+
+.login-container {
+  background: white;
+  padding: 40px;
+  width: 350px;
+  border-radius: 10px;
+  text-align: center;
+
+  .logo {
+    width: 200px;
+  }
+}
+
+.google-logo {
+  width: 40px;
+  margin-bottom: 10px;
+}
+
+h2 {
+  margin-bottom: 40px;
+  color: #131bb6;
+}
+
+form {
+  text-align: left;
+}
+
+label {
+  font-size: 14px;
+  display: block;
+  margin: 10px 0 5px;
+  color: rgb(15, 23, 166);
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+.sign-in-btn {
+  width: 100%;
+  display: block;
+  text-align: center;
+  background: #1d9bf0;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+  text-decoration: none;
+  padding: 10px;
+  margin: 10px;
+}
+
+@media (max-width: 599px) {
+  .login-container {
+    width: 250px;
+  }
+}

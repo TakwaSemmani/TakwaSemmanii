@@ -1,0 +1,81 @@
+@import url("https://fonts.googleapis.com/css2?family=Libertinus+Mono&family=Manufacturing+Consent&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Mozilla+Headline:wght@200..700&family=Mulish:ital,wght@0,200..1000;1,200..1000&family=Nata+Sans:wght@100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Winky+Rough:ital,wght@0,300..900;1,300..900&display=swap");
+/* General Styles */
+
+body {
+  font-family: "Nata Sans", sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #efd8d8;
+}
+
+header {
+  background: linear-gradient(to right, #fdb0c3, #fabebe);
+  color: #dd2d59;
+  padding: 15px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  margin: 8px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 15px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: rgb(186, 30, 30);
+}
+
+.nav-links a:hover {
+  text-decoration: underline;
+}
+
+.products {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+.product {
+  background: white;
+  padding: 15px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.product img {
+  max-width: 100%;
+  border-radius: 6px;
+}
+
+.Collection {
+  text-align: center;
+}
+
+button {
+  margin-top: 10px;
+  padding: 8px 15px;
+  background: #df7171;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #dd2d59;
+}
+
+@media (min-width: 600px) and (max-width: 1000px) {
+  .nav-links {
+    margin-left: 40px;
+  }
+}
